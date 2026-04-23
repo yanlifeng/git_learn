@@ -1,5 +1,6 @@
 #include <iostream>
-int main() {
-    std::cout << "hello" << std::endl;
+int main(int argc, char* argv[]) {
+    if (argc == 2) std::cout << argv[1] << std::endl;
+    else std::cout << "hello" << std::endl;
     return 0;
 }
