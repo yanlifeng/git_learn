@@ -1,5 +1,6 @@
 #include <iostream>
 int main() {
-    std::cout << "hello" << std::endl;
+    if (argc == 2) std::cout << argv[1] << std::endl;
+    else std::cout << "dog" << std::endl;
     return 0;
 }
